@@ -5,3 +5,14 @@ body {
 h1 {
     color: blue;
 }
+
+.step {
+    color: #124760;
+}
+
+.done {
+    color: green;
+}
+.not-done {
+    color: red;
+}
